@@ -1,240 +1,104 @@
 <div align="center">
 
-<!-- Header with Wave Animation -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Ashutosh%20Salunkhe&fontSize=80&fontColor=fff&animation=twinkling&fontAlignY=35" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A0A0B,50:111827,100:0A0A0B&height=140&section=header&text=Ashutosh%20Salunkhe&fontSize=44&fontColor=F8FAFC&fontAlignY=42&desc=AI-Powered%20Java%20Backend%20Developer&descSize=17&descColor=38BDF8&descAlignY=68" width="100%" alt="Ashutosh Salunkhe Banner"/>
 
-</div>
+<br/>
 
-<!-- Animated Typing -->
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=32&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&random=false&width=800&height=100&lines=Full+Stack+Developer+%F0%9F%9A%80;AI+%26+Machine+Learning+Enthusiast+%F0%9F%A7%A0;Building+Tomorrow's+Technology+%F0%9F%8C%9F;Open+Source+Contributor+%F0%9F%92%BB;Sailing+to+Find+My+All+Blue+%F0%9F%8C%8A" alt="Typing SVG" />
-</p>
-
-<!-- Profile Views and Social Badges -->
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=ASHUTOSH-SALUNKHE&label=Profile%20Views&color=00D9FF&style=for-the-badge" alt="Profile Views" />
-  <img src="https://img.shields.io/github/followers/ASHUTOSH-SALUNKHE?label=Followers&style=for-the-badge&color=00D9FF&logo=github" alt="GitHub Followers" />
-  <img src="https://img.shields.io/github/stars/ASHUTOSH-SALUNKHE?label=Stars&style=for-the-badge&color=00D9FF&logo=github" alt="GitHub Stars" />
-</p>
-
----
-
-<!-- About Me Section with Modern Cards -->
-<div align="center">
-
-## 🚀 About Me
-
-</div>
-
-<table align="center" width="100%">
-<tr>
-<td width="60%" valign="top">
-
-```javascript
-const ashutosh = {
-    location: "🌏 Maharashtra, India",
-    title: "Full Stack Developer & AI Enthusiast",
-    currentProject: "🔆 Advanced Solar Panel Prediction AI",
-    
-    technologies: {
-        frontend: ["React", "Next.js", "TypeScript", "Tailwind"],
-        backend: ["Node.js", "Express", "Spring Boot"],
-        databases: ["MongoDB", "PostgreSQL", "Redis"],
-        tools: ["Docker", "Git", "Postman", "VS Code"]
-    },
-    
-    focus: ["Web3 Technology", "Machine Learning", "Cloud Native"],
-    hobbies: ["Problem Solving", "Building Cool Stuff", "Open Source"],
-    
-    lifeGoal: "Sailing to find my All Blue! 🌊⛵"
-};
-```
-
-### 📫 Reach Me At
-[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-Visit_My_Site-00D9FF?style=for-the-badge)](https://ashutoshsalunkheportfolio.netlify.app/)
-[![Email](https://img.shields.io/badge/📧_Email-ashutoshsalunkhe2004@gmail.com-00D9FF?style=for-the-badge)](mailto:ashutoshsalunkhe2004@gmail.com)
-
-</td>
-<td width="40%" valign="top">
-
-<img src="https://github.com/ASHUTOSH-SALUNKHE/ASHUTOSH-SALUNKHE/blob/main/luffy.gif" width="100%" alt="Coding GIF"/>
-
-### 🎯 Current Focus
-
-- 🔭 Building **Solar Panel Prediction AI**
-- 🌱 Learning **Advanced Web Technologies**
-- 👯 Looking to collaborate on **Innovative Projects**
-- ⚡ Fun fact: **Debugging is like being a detective!**
-
-</td>
-</tr>
-</table>
-
----
-
-<!-- Tech Stack with Beautiful Cards -->
-<div align="center">
-
-## 💻 Tech Stack & Tools
-
-### Frontend Magic ✨
-
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Shadcn/UI](https://img.shields.io/badge/shadcn%2Fui-000000?style=for-the-badge&logo=shadcnui&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Zustand](https://img.shields.io/badge/Zustand-443E38?style=for-the-badge&logo=react&logoColor=white)
-
-### Backend Power ⚡
-
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
-
-### Database & ORM 💾
-
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-00758F?style=for-the-badge&logo=mysql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=Prisma&logoColor=white)
-![Drizzle](https://img.shields.io/badge/Drizzle-C5F74F?style=for-the-badge&logo=drizzle&logoColor=black)
-
-### Cloud & DevOps ☁️
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=white)
-![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white)
-
-### Development Tools 🛠️
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual%20studio%20code&logoColor=white)
-![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellij-idea&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=Postman&logoColor=white)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_Site-0A0A0B?style=flat-square&logo=vercel&logoColor=white)](https://ashutoshsalunkheportfolio.netlify.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ashutosh-salunkhe-1a8682373)
+[![Email](https://img.shields.io/badge/Email-ashutoshsalunkhe2004%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:ashutoshsalunkhe2004@gmail.com)
+[![GitHub Followers](https://img.shields.io/github/followers/ASHUTOSH-SALUNKHE?style=flat-square&color=18181B&logo=github)](https://github.com/ASHUTOSH-SALUNKHE)
 
 </div>
 
 ---
 
-<!-- GitHub Stats with Better Design -->
-<div align="center">
+### About Me
 
-## 📊 GitHub Analytics
+I build secure, production-grade **Java & Spring Boot** backends, distributed microservices, and AI-powered products that ship to real users.
 
-<table align="center" width="100%">
-<tr>
-<td width="50%" align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=ASHUTOSH-SALUNKHE&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&text_color=FFFFFF&ring_color=00D9FF&fire_color=00D9FF" alt="GitHub Stats" width="100%"/>
-
-</td>
-<td width="50%" align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=ASHUTOSH-SALUNKHE&theme=radical&hide_border=true&background=0D1117&stroke=00D9FF&ring=00D9FF&fire=00D9FF&currStreakLabel=00D9FF&sideLabels=00D9FF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=FFFFFF" alt="GitHub Streak" width="100%"/>
-
-</td>
-</tr>
-</table>
-
-<table align="center" width="100%">
-<tr>
-<td width="50%" align="center">
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ASHUTOSH-SALUNKHE&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=FFFFFF&langs_count=8" alt="Top Languages" width="100%"/>
-
-</td>
-<td width="50%" align="center">
-
-<img src="https://github-contributor-stats.vercel.app/api?username=ASHUTOSH-SALUNKHE&limit=5&theme=radical&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=FFFFFF&icon_color=00D9FF" alt="Top Contributed Repos" width="100%"/>
-
-</td>
-</tr>
-</table>
-
-<!-- Activity Graph -->
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ASHUTOSH-SALUNKHE&theme=react-dark&hide_border=true&bg_color=0D1117&color=00D9FF&line=00D9FF&point=FFFFFF&area=true&area_color=00D9FF" width="100%" alt="Contribution Graph"/>
-
-</div>
+- Launched **[SolarPredictAI](https://solarpredictai.xyz/)** — AI solar feasibility SaaS (**100+ users**, early revenue)
+- Built **[LingoBird](https://lingobird-nu.vercel.app)** — offline-first AI language learning desktop app (**300+ users**)
+- Designed **[Distributed Real-Time Chat](https://github.com/ASHUTOSH-SALUNKHE/distributed-chat-application)** — 5 Spring Boot microservices with Kafka, Cassandra, Redis & OpenTelemetry (**179 passing tests**)
+- Solved **300+ DSA problems** in Java · B.Tech Electrical Engineering (ADCET, Ashta · 2022–2025)
 
 ---
 
-<!-- GitHub Trophies -->
-<div align="center">
+### Featured Projects
 
-## 🏆 GitHub Achievements
-
-<img src="https://github-profile-trophy.vercel.app/?username=ASHUTOSH-SALUNKHE&theme=radical&no-frame=true&no-bg=false&margin-w=4&column=7&title=Stars,Followers,Commits,Repositories,MultipleLang,PullRequest,Issues" width="100%" alt="GitHub Trophies"/>
-
-</div>
-
----
-
-<!-- Snake Animation -->
-<div align="center">
-
-## 🐍 Contribution Snake
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/platane/platane/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/platane/platane/output/github-contribution-grid-snake.svg">
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/platane/platane/output/github-contribution-grid-snake.svg">
-</picture>
-
-</div>
+| Project | Highlights | Stack | Links |
+| :--- | :--- | :--- | :---: |
+| **[Distributed Real-Time Chat](https://github.com/ASHUTOSH-SALUNKHE/distributed-chat-application)** | 5 microservices (Eureka, Gateway, Auth, Core, Notification), zero-trust JWT + Redis blacklist, Kafka UUID fan-out, Resilience4j, **179 tests** | `Java 21` `Spring Boot 4.1` `Kafka` `Cassandra` `PostgreSQL` `Redis` `STOMP` `Docker` | [Code](https://github.com/ASHUTOSH-SALUNKHE/distributed-chat-application) · [Docs](https://ashutosh-salunkhe.github.io/distributed-chat-application/) |
+| **[SolarPredictAI](https://github.com/ASHUTOSH-SALUNKHE/solarPredictAI)** | AI solar feasibility SaaS (**100+ users**, early revenue), JWT refresh rotation, atomic Redis Lua rate limiting, Gemini AI pipeline | `Java` `Spring Boot` `Spring Security` `Redis Lua` `PostgreSQL` `MongoDB` `Docker` | [Code](https://github.com/ASHUTOSH-SALUNKHE/solarPredictAI) · [Live](https://solarpredictai.xyz/) |
+| **[LingoBird](https://github.com/ASHUTOSH-SALUNKHE/lingobird)** | Free, offline-first AI language learning desktop app (**300+ users**), FSRS flashcards, 20 Piper neural voices, Whisper STT, 15+ mini-games | `TypeScript` `Next.js 16` `React 19` `Tailwind v4` `FSRS` `Piper` `Whisper` | [Code](https://github.com/ASHUTOSH-SALUNKHE/lingobird) · [Live](https://lingobird-nu.vercel.app) |
+| **[Login Activity Monitor](https://github.com/ASHUTOSH-SALUNKHE/LOGIN-MONITOR)** | Brute-force & suspicious login detection with Redis rate limiting, CAPTCHA/2FA OTP, RBAC, and monitoring dashboards | `Java 21` `Spring Boot 4` `MySQL` `Flyway` `Redis` `Prometheus` `Grafana` `Zipkin` | [Code](https://github.com/ASHUTOSH-SALUNKHE/LOGIN-MONITOR) |
+| **[TrueMatch](https://github.com/ASHUTOSH-SALUNKHE/truematch)** | Full-stack AI personality analyzer backed by Google Gemini and PostgreSQL | `Spring Boot 4` `Spring Security` `PostgreSQL` `Gemini AI` `Docker` `React 19` | [Code](https://github.com/ASHUTOSH-SALUNKHE/truematch) · [Live](https://truematch-app.netlify.app/) |
+| **[AutoFill Pro](https://github.com/ASHUTOSH-SALUNKHE/autofill_extension)** | Privacy-first form autofill extension with AES-GCM 256-bit local storage and 5-layer matching + optional AI fallback | `TypeScript` `Web Crypto` `IndexedDB` `WebLLM` `Ollama` | [Code](https://github.com/ASHUTOSH-SALUNKHE/autofill_extension) |
 
 ---
 
-<!-- Connect Section with Cards -->
-<div align="center">
+### Tech Stack
 
-## 🤝 Let's Connect & Collaborate
+**Backend & Microservices**
 
-<p>
-<a href="https://ashutoshsalunkheportfolio.netlify.app/" target="_blank">
-<img src="https://img.shields.io/badge/🌐_Portfolio-Visit_My_Website-00D9FF?style=for-the-badge&logoColor=white" alt="Portfolio"/>
-</a>
-<a href="https://www.linkedin.com/in/ashutosh-salunkhe-1a8682373" target="_blank">
-<img src="https://img.shields.io/badge/LinkedIn-Connect_With_Me-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-<a href="mailto:ashutoshsalunkhe2004@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-Drop_A_Mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-</a>
-<a href="https://github.com/ASHUTOSH-SALUNKHE" target="_blank">
-<img src="https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</a>
-</p>
+![Java](https://img.shields.io/badge/Java_21-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![Spring Cloud](https://img.shields.io/badge/Spring_Cloud-6DB33F?style=flat-square&logo=spring&logoColor=white)
+![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white)
+![Resilience4j](https://img.shields.io/badge/Resilience4j-1E293B?style=flat-square)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![WebSocket STOMP](https://img.shields.io/badge/WebSocket_STOMP-0F172A?style=flat-square)
 
-</div>
+**Data & Messaging**
+
+![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
+![Cassandra](https://img.shields.io/badge/Cassandra-1287B1?style=flat-square&logo=apachecassandra&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Flyway](https://img.shields.io/badge/Flyway-CC0200?style=flat-square&logo=flyway&logoColor=white)
+
+**DevOps, Observability & AI**
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-425CC7?style=flat-square&logo=opentelemetry&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
+![Gemini AI](https://img.shields.io/badge/Google_Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+
+**Frontend**
+
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=000)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 
 ---
 
-<!-- Quote Section -->
-<div align="center">
+### Experience & Achievements
 
-### 💭 Quote of the Day
-
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical&quote=The%20only%20way%20to%20do%20great%20work%20is%20to%20love%20what%20you%20do&author=Steve%20Jobs" alt="Quote"/>
-
-</div>
+- **Founder & Java Backend Developer** — *SolarPredictAI* (`Aug 2025 – Sep 2026`)
+  - Built and monetized an AI solar feasibility SaaS with JWT refresh rotation, Redis Lua rate limiting, Flyway, Docker, and Gemini AI (**100+ users**).
+- **Trainee** — *Kiran Academy, Pune* (`Feb 2026 – Oct 2026`)
+  - Industrial software development training and team project delivery.
+- **Intern** — *Noble IT Solutions, Sangli* (`Feb 2025 – May 2025`)
+  - Built a school examination registration portal used by **500+ students** (MERN) and resolved 10+ production issues.
+- **Awards:** Best UI/UX Website Design (*SolarPredictAI*), Best Backend Design (*Inter-College Java Competition*), 3rd Place (*College-Level Coding Competition*).
 
 ---
 
-<!-- Footer -->
+### GitHub Overview
+
 <div align="center">
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=ASHUTOSH-SALUNKHE&show_icons=true&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&text_color=E2E8F0&rank_icon=github" alt="GitHub Stats"/>
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ASHUTOSH-SALUNKHE&layout=compact&langs_count=6&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=E2E8F0" alt="Top Languages"/>
+</div>
 
-### ⭐ Show Some Love By Starring Repositories!
+<br/>
 
-<img src="https://github.com/user-attachments/assets/54dc1f7a-f327-43ab-ae9c-58c7421eee39" alt="Footer Animation" width="60%"/>
-
-### 🎯 *"In the vast ocean of programming, I'm sailing to find my All Blue!"* 🌊
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%"/>
-
+<div align="center">
+  <sub>Always open to backend engineering roles, distributed systems discussions, and collaborations — <a href="mailto:ashutoshsalunkhe2004@gmail.com">get in touch</a>.</sub>
 </div>
